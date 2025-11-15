@@ -1,0 +1,44 @@
+{
+  "project": "Vision Project - Face Detection System",
+  "version": "1.0.0",
+  "description": "Sistema de detecci\u00c3\u00b3n de rostros con captura autom\u00c3\u00a1tica",
+  "camera": {
+    "index": 0,
+    "resolution": "auto",
+    "fps": 30,
+    "detected_width": 640,
+    "detected_height": 480,
+    "detected_fps": 30,
+    "configured": true
+  },
+  "face_detection": {
+    "scale_factor": 1.1,
+    "min_neighbors": 5,
+    "min_face_size": [
+      30,
+      30
+    ],
+    "draw_rectangles": true,
+    "save_detected_faces": true
+  },
+  "storage": {
+    "base_directory": "captures",
+    "organize_by_date": true,
+    "save_grayscale": true,
+    "save_original": true,
+    "cleanup_days": 30,
+    "max_storage_mb": 5000
+  },
+  "automation": {
+    "enabled": true,
+    "interval_minutes": 10,
+    "platform": "auto",
+    "log_level": "INFO"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs/face_detection.log",
+    "max_size_mb": 50,
+    "backup_count": 5
+  }
+}

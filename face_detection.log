@@ -1,0 +1,269 @@
+2025-11-14 16:31:19,019 - INFO - ==================================================
+2025-11-14 16:31:19,020 - INFO - Iniciando ejecución programada de detección
+2025-11-14 16:31:19,020 - INFO - ==================================================
+2025-11-14 16:31:19,020 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 16:31:19,097 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 16:31:19,097 - INFO - Capturando imagen...
+2025-11-14 16:31:33,766 - INFO - Cámara 0 abierta correctamente
+2025-11-14 16:31:37,430 - INFO - Rostros detectados: 0
+2025-11-14 16:31:37,430 - INFO - No se detectaron rostros en esta captura
+2025-11-14 16:31:37,496 - INFO - Limpiando capturas antiguas...
+2025-11-14 16:31:37,496 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 16:31:37,497 - INFO - Estadísticas de capturas:
+2025-11-14 16:31:37,497 - INFO -   - Carpetas: 0
+2025-11-14 16:31:37,497 - INFO -   - Archivos: 0
+2025-11-14 16:31:37,497 - INFO -   - Tamaño total: 0.00 MB
+2025-11-14 16:31:37,497 - INFO - ==================================================
+2025-11-14 16:31:37,497 - INFO - Ejecución completada exitosamente
+2025-11-14 16:31:37,497 - INFO - ==================================================
+2025-11-14 16:31:49,960 - INFO - ==================================================
+2025-11-14 16:31:49,960 - INFO - Iniciando ejecución programada de detección
+2025-11-14 16:31:49,960 - INFO - ==================================================
+2025-11-14 16:31:49,960 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 16:31:49,993 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 16:31:49,993 - INFO - Capturando imagen...
+2025-11-14 16:32:05,214 - INFO - Cámara 0 abierta correctamente
+2025-11-14 16:32:07,816 - INFO - Rostros detectados: 0
+2025-11-14 16:32:07,817 - INFO - No se detectaron rostros en esta captura
+2025-11-14 16:32:07,827 - INFO - Limpiando capturas antiguas...
+2025-11-14 16:32:07,828 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 16:32:07,828 - INFO - Estadísticas de capturas:
+2025-11-14 16:32:07,828 - INFO -   - Carpetas: 0
+2025-11-14 16:32:07,829 - INFO -   - Archivos: 0
+2025-11-14 16:32:07,829 - INFO -   - Tamaño total: 0.00 MB
+2025-11-14 16:32:07,829 - INFO - ==================================================
+2025-11-14 16:32:07,829 - INFO - Ejecución completada exitosamente
+2025-11-14 16:32:07,829 - INFO - ==================================================
+2025-11-14 16:37:58,609 - INFO - ==================================================
+2025-11-14 16:37:58,609 - INFO - Iniciando ejecución programada de detección
+2025-11-14 16:37:58,609 - INFO - ==================================================
+2025-11-14 16:37:58,610 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 16:37:58,644 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 16:37:58,644 - INFO - Capturando imagen...
+2025-11-14 16:38:13,057 - INFO - Cámara 0 abierta correctamente
+2025-11-14 16:38:15,618 - INFO - Rostros detectados: 1
+2025-11-14 16:38:15,622 - INFO - Imagen guardada: C:\Users\pollo\vision_project\captures\2025-11-14\face_detection_20251114_163815.jpg
+2025-11-14 16:38:15,625 - INFO - Imagen en escala de grises guardada: C:\Users\pollo\vision_project\captures\2025-11-14\face_detection_20251114_163815_gray.jpg
+2025-11-14 16:38:15,632 - INFO - Limpiando capturas antiguas...
+2025-11-14 16:38:15,670 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 16:38:15,671 - INFO - Estadísticas de capturas:
+2025-11-14 16:38:15,671 - INFO -   - Carpetas: 1
+2025-11-14 16:38:15,671 - INFO -   - Archivos: 2
+2025-11-14 16:38:15,671 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 16:38:15,671 - INFO - ==================================================
+2025-11-14 16:38:15,671 - INFO - Ejecución completada exitosamente
+2025-11-14 16:38:15,672 - INFO - ==================================================
+2025-11-14 16:39:42,962 - INFO - ==================================================
+2025-11-14 16:39:42,962 - INFO - Iniciando ejecución programada de detección
+2025-11-14 16:39:42,962 - INFO - ==================================================
+2025-11-14 16:39:42,962 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 16:39:42,997 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 16:39:42,998 - INFO - Capturando imagen...
+2025-11-14 16:39:57,314 - INFO - Cámara 0 abierta correctamente
+2025-11-14 16:39:59,805 - INFO - Rostros detectados: 0
+2025-11-14 16:39:59,805 - INFO - No se detectaron rostros en esta captura
+2025-11-14 16:39:59,812 - INFO - Limpiando capturas antiguas...
+2025-11-14 16:39:59,827 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 16:39:59,828 - INFO - Estadísticas de capturas:
+2025-11-14 16:39:59,828 - INFO -   - Carpetas: 1
+2025-11-14 16:39:59,828 - INFO -   - Archivos: 2
+2025-11-14 16:39:59,828 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 16:39:59,828 - INFO - ==================================================
+2025-11-14 16:39:59,828 - INFO - Ejecución completada exitosamente
+2025-11-14 16:39:59,828 - INFO - ==================================================
+2025-11-14 16:45:00,029 - INFO - ==================================================
+2025-11-14 16:45:00,029 - INFO - Iniciando ejecución programada de detección
+2025-11-14 16:45:00,030 - INFO - ==================================================
+2025-11-14 16:45:00,030 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 16:45:00,070 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 16:45:00,070 - INFO - Capturando imagen...
+2025-11-14 16:45:14,852 - INFO - Cámara 0 abierta correctamente
+2025-11-14 16:45:17,444 - INFO - Rostros detectados: 0
+2025-11-14 16:45:17,444 - INFO - No se detectaron rostros en esta captura
+2025-11-14 16:45:17,453 - INFO - Limpiando capturas antiguas...
+2025-11-14 16:45:17,467 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 16:45:17,469 - INFO - Estadísticas de capturas:
+2025-11-14 16:45:17,469 - INFO -   - Carpetas: 1
+2025-11-14 16:45:17,470 - INFO -   - Archivos: 2
+2025-11-14 16:45:17,470 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 16:45:17,470 - INFO - ==================================================
+2025-11-14 16:45:17,470 - INFO - Ejecución completada exitosamente
+2025-11-14 16:45:17,471 - INFO - ==================================================
+2025-11-14 16:46:21,285 - INFO - ==================================================
+2025-11-14 16:46:21,286 - INFO - Iniciando ejecución programada de detección
+2025-11-14 16:46:21,286 - INFO - ==================================================
+2025-11-14 16:46:21,286 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 16:46:21,327 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 16:46:21,328 - INFO - Capturando imagen...
+2025-11-14 16:46:35,797 - INFO - Cámara 0 abierta correctamente
+2025-11-14 16:46:38,419 - INFO - Rostros detectados: 0
+2025-11-14 16:46:38,419 - INFO - No se detectaron rostros en esta captura
+2025-11-14 16:46:38,427 - INFO - Limpiando capturas antiguas...
+2025-11-14 16:46:38,448 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 16:46:38,449 - INFO - Estadísticas de capturas:
+2025-11-14 16:46:38,449 - INFO -   - Carpetas: 1
+2025-11-14 16:46:38,449 - INFO -   - Archivos: 2
+2025-11-14 16:46:38,449 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 16:46:38,450 - INFO - ==================================================
+2025-11-14 16:46:38,450 - INFO - Ejecución completada exitosamente
+2025-11-14 16:46:38,450 - INFO - ==================================================
+2025-11-14 18:32:57,254 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 18:32:57,281 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 18:32:57,282 - INFO - === Iniciando captura única ===
+2025-11-14 18:33:12,455 - INFO - Cámara 0 abierta correctamente
+2025-11-14 18:33:14,976 - INFO - Rostros detectados: 0
+2025-11-14 18:33:14,976 - INFO - No se detectaron rostros en esta captura
+2025-11-14 18:33:14,976 - INFO - No se detectaron rostros
+2025-11-14 18:46:11,858 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 18:46:11,896 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 18:46:11,896 - INFO - === Iniciando captura única ===
+2025-11-14 18:46:27,363 - INFO - Cámara 0 abierta correctamente
+2025-11-14 18:46:29,978 - INFO - Rostros detectados: 0
+2025-11-14 18:46:29,978 - INFO - No se detectaron rostros en esta captura
+2025-11-14 18:46:29,978 - INFO - No se detectaron rostros
+2025-11-14 18:46:30,605 - INFO - ==================================================
+2025-11-14 18:46:30,606 - INFO - Iniciando ejecución programada de detección
+2025-11-14 18:46:30,606 - INFO - ==================================================
+2025-11-14 18:46:30,606 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 18:46:30,650 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 18:46:30,650 - INFO - Capturando imagen...
+2025-11-14 18:46:46,072 - INFO - Cámara 0 abierta correctamente
+2025-11-14 18:46:48,290 - INFO - Rostros detectados: 0
+2025-11-14 18:46:48,290 - INFO - No se detectaron rostros en esta captura
+2025-11-14 18:46:48,356 - INFO - Limpiando capturas antiguas...
+2025-11-14 18:46:48,402 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 18:46:48,403 - INFO - Estadísticas de capturas:
+2025-11-14 18:46:48,404 - INFO -   - Carpetas: 1
+2025-11-14 18:46:48,404 - INFO -   - Archivos: 2
+2025-11-14 18:46:48,404 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 18:46:48,404 - INFO - ==================================================
+2025-11-14 18:46:48,404 - INFO - Ejecución completada exitosamente
+2025-11-14 18:46:48,404 - INFO - ==================================================
+2025-11-14 18:55:42,903 - INFO - ==================================================
+2025-11-14 18:55:42,903 - INFO - Iniciando ejecución programada de detección
+2025-11-14 18:55:42,903 - INFO - ==================================================
+2025-11-14 18:55:42,904 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 18:55:42,939 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 18:55:42,939 - INFO - Capturando imagen...
+2025-11-14 18:55:57,908 - INFO - Cámara 0 abierta correctamente
+2025-11-14 18:56:00,491 - INFO - Rostros detectados: 0
+2025-11-14 18:56:00,492 - INFO - No se detectaron rostros en esta captura
+2025-11-14 18:56:00,501 - INFO - Limpiando capturas antiguas...
+2025-11-14 18:56:00,518 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 18:56:00,520 - INFO - Estadísticas de capturas:
+2025-11-14 18:56:00,520 - INFO -   - Carpetas: 1
+2025-11-14 18:56:00,520 - INFO -   - Archivos: 2
+2025-11-14 18:56:00,520 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 18:56:00,520 - INFO - ==================================================
+2025-11-14 18:56:00,521 - INFO - Ejecución completada exitosamente
+2025-11-14 18:56:00,521 - INFO - ==================================================
+2025-11-14 19:38:47,596 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 19:38:47,633 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 19:38:47,633 - INFO - === Iniciando captura única ===
+2025-11-14 19:39:02,745 - INFO - Cámara 0 abierta correctamente
+2025-11-14 19:39:05,286 - INFO - Rostros detectados: 0
+2025-11-14 19:39:05,287 - INFO - No se detectaron rostros en esta captura
+2025-11-14 19:39:05,287 - INFO - No se detectaron rostros
+2025-11-14 19:47:05,633 - INFO - ==================================================
+2025-11-14 19:47:05,633 - INFO - Iniciando ejecución programada de detección
+2025-11-14 19:47:05,634 - INFO - ==================================================
+2025-11-14 19:47:05,634 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 19:47:05,667 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 19:47:05,667 - INFO - Capturando imagen...
+2025-11-14 19:47:22,412 - INFO - Cámara 0 abierta correctamente
+2025-11-14 19:47:25,165 - INFO - Rostros detectados: 0
+2025-11-14 19:47:25,165 - INFO - No se detectaron rostros en esta captura
+2025-11-14 19:47:25,176 - INFO - Limpiando capturas antiguas...
+2025-11-14 19:47:25,197 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 19:47:25,199 - INFO - Estadísticas de capturas:
+2025-11-14 19:47:25,199 - INFO -   - Carpetas: 1
+2025-11-14 19:47:25,199 - INFO -   - Archivos: 2
+2025-11-14 19:47:25,199 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 19:47:25,199 - INFO - ==================================================
+2025-11-14 19:47:25,199 - INFO - Ejecución completada exitosamente
+2025-11-14 19:47:25,199 - INFO - ==================================================
+2025-11-14 19:54:02,926 - INFO - ==================================================
+2025-11-14 19:54:02,926 - INFO - Iniciando ejecución programada de detección
+2025-11-14 19:54:02,926 - INFO - ==================================================
+2025-11-14 19:54:02,927 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 19:54:02,959 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 19:54:02,959 - INFO - Capturando imagen...
+2025-11-14 22:25:16,515 - INFO - ==================================================
+2025-11-14 22:25:16,541 - INFO - Iniciando ejecución programada de detección
+2025-11-14 22:25:16,542 - INFO - ==================================================
+2025-11-14 22:25:16,542 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 22:25:18,249 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 22:25:18,250 - INFO - Capturando imagen...
+2025-11-14 22:25:45,689 - INFO - Cámara 0 abierta correctamente
+2025-11-14 22:25:49,364 - INFO - Rostros detectados: 0
+2025-11-14 22:25:49,365 - INFO - No se detectaron rostros en esta captura
+2025-11-14 22:25:49,449 - INFO - Limpiando capturas antiguas...
+2025-11-14 22:25:49,478 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 22:25:49,480 - INFO - Estadísticas de capturas:
+2025-11-14 22:25:49,480 - INFO -   - Carpetas: 1
+2025-11-14 22:25:49,480 - INFO -   - Archivos: 2
+2025-11-14 22:25:49,480 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 22:25:49,480 - INFO - ==================================================
+2025-11-14 22:25:49,480 - INFO - Ejecución completada exitosamente
+2025-11-14 22:25:49,480 - INFO - ==================================================
+2025-11-14 22:34:03,472 - INFO - ==================================================
+2025-11-14 22:34:03,473 - INFO - Iniciando ejecución programada de detección
+2025-11-14 22:34:03,473 - INFO - ==================================================
+2025-11-14 22:34:03,473 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 22:34:03,549 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 22:34:03,549 - INFO - Capturando imagen...
+2025-11-14 22:34:19,519 - INFO - Cámara 0 abierta correctamente
+2025-11-14 22:34:22,641 - INFO - Rostros detectados: 0
+2025-11-14 22:34:22,641 - INFO - No se detectaron rostros en esta captura
+2025-11-14 22:34:22,657 - INFO - Limpiando capturas antiguas...
+2025-11-14 22:34:22,675 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 22:34:22,676 - INFO - Estadísticas de capturas:
+2025-11-14 22:34:22,676 - INFO -   - Carpetas: 1
+2025-11-14 22:34:22,676 - INFO -   - Archivos: 2
+2025-11-14 22:34:22,676 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 22:34:22,676 - INFO - ==================================================
+2025-11-14 22:34:22,676 - INFO - Ejecución completada exitosamente
+2025-11-14 22:34:22,676 - INFO - ==================================================
+2025-11-14 22:44:03,814 - INFO - ==================================================
+2025-11-14 22:44:03,815 - INFO - Iniciando ejecución programada de detección
+2025-11-14 22:44:03,815 - INFO - ==================================================
+2025-11-14 22:44:03,815 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 22:44:03,901 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 22:44:03,901 - INFO - Capturando imagen...
+2025-11-14 22:54:03,885 - INFO - ==================================================
+2025-11-14 22:54:03,886 - INFO - Iniciando ejecución programada de detección
+2025-11-14 22:54:03,886 - INFO - ==================================================
+2025-11-14 22:54:03,887 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 22:54:03,974 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 22:54:03,974 - INFO - Capturando imagen...
+2025-11-14 22:54:21,747 - INFO - Cámara 0 abierta correctamente
+2025-11-14 22:54:25,422 - INFO - Rostros detectados: 0
+2025-11-14 22:54:25,422 - INFO - No se detectaron rostros en esta captura
+2025-11-14 22:54:25,479 - INFO - Limpiando capturas antiguas...
+2025-11-14 22:54:25,507 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 22:54:25,508 - INFO - Estadísticas de capturas:
+2025-11-14 22:54:25,508 - INFO -   - Carpetas: 1
+2025-11-14 22:54:25,508 - INFO -   - Archivos: 2
+2025-11-14 22:54:25,508 - INFO -   - Tamaño total: 0.12 MB
+2025-11-14 22:54:25,509 - INFO - ==================================================
+2025-11-14 22:54:25,509 - INFO - Ejecución completada exitosamente
+2025-11-14 22:54:25,509 - INFO - ==================================================
+2025-11-14 23:04:03,304 - INFO - ==================================================
+2025-11-14 23:04:03,305 - INFO - Iniciando ejecución programada de detección
+2025-11-14 23:04:03,306 - INFO - ==================================================
+2025-11-14 23:04:03,306 - INFO - Usando cascada por defecto: C:\Users\pollo\vision_project\vision_env\Lib\site-packages\cv2\data\haarcascade_frontalface_default.xml
+2025-11-14 23:04:03,357 - INFO - Clasificador Haar Cascade cargado correctamente
+2025-11-14 23:04:03,357 - INFO - Capturando imagen...
+2025-11-14 23:04:21,333 - INFO - Cámara 0 abierta correctamente
+2025-11-14 23:04:24,973 - INFO - Rostros detectados: 1
+2025-11-14 23:04:25,010 - INFO - Imagen guardada: C:\Users\pollo\vision_project\captures\2025-11-14\face_detection_20251114_230424.jpg
+2025-11-14 23:04:25,013 - INFO - Imagen en escala de grises guardada: C:\Users\pollo\vision_project\captures\2025-11-14\face_detection_20251114_230424_gray.jpg
+2025-11-14 23:04:25,030 - INFO - Limpiando capturas antiguas...
+2025-11-14 23:04:25,055 - INFO - Total de carpetas eliminadas: 0
+2025-11-14 23:04:25,057 - INFO - Estadísticas de capturas:
+2025-11-14 23:04:25,058 - INFO -   - Carpetas: 1
+2025-11-14 23:04:25,058 - INFO -   - Archivos: 4
+2025-11-14 23:04:25,058 - INFO -   - Tamaño total: 0.23 MB
+2025-11-14 23:04:25,058 - INFO - ==================================================
+2025-11-14 23:04:25,058 - INFO - Ejecución completada exitosamente
+2025-11-14 23:04:25,058 - INFO - ==================================================

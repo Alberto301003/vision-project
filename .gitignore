@@ -1,0 +1,29 @@
+# Entorno virtual
+vision_env/
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Capturas y logs (datos generados)
+captures/
+logs/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+*.egg-info/
+*.dist-info/
+build/
+dist/
+
+# Config sensible (opcional)
+# config.json

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Detección de Rostros</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .stats {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            color: white;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.8;
+            margin-bottom: 5px;
+        }
+
+        .stat-value {
+            font-size: 1.8em;
+            font-weight: bold;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .image-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 100%;
+            overflow: hidden;
+            background: #f0f0f0;
+        }
+
+        .image-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .image-info {
+            padding: 20px;
+        }
+
+        .image-info h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .image-details {
+            color: #666;
+            font-size: 0.9em;
+            line-height: 1.6;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .detail-label {
+            font-weight: 600;
+            color: #444;
+        }
+
+        .detail-value {
+            color: #888;
+        }
+
+        .download-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 15px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.9em;
+            transition: background 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background: #764ba2;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            max-width: 90%;
+            max-height: 90%;
+            background: white;
+            border-radius: 10px;
+            overflow: auto;
+        }
+
+        .modal-content img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1001;
+            transition: color 0.3s ease;
+        }
+
+        .close:hover {
+            color: #ccc;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+
+        .footer p {
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📸 Galería de Detección de Rostros</h1>
+            <p>Sistema de Visión por Computadora - Vision Project</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-label">Fecha de Captura</div>
+                <div class="stat-value">14/11/2025</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Total de Imágenes</div>
+                <div class="stat-value">2</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Rostros Detectados</div>
+                <div class="stat-value">0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Tamaño Total</div>
+                <div class="stat-value">127.4 KB</div>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <!-- Imagen a Color -->
+            <div class="gallery-item">
+                <div class="image-container" onclick="openModal('captures/2025-11-14/face_detection_20251114_163815.jpg')">
+                    <img src="captures/2025-11-14/face_detection_20251114_163815.jpg" alt="Imagen a Color">
+                </div>
+                <div class="image-info">
+                    <h3>📷 Captura Original (Color)</h3>
+                    <div class="image-details">
+                        <div class="detail-row">
+                            <span class="detail-label">Archivo:</span>
+                            <span class="detail-value">face_detection_20251114_163815.jpg</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Tamaño:</span>
+                            <span class="detail-value">71.5 KB</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Formato:</span>
+                            <span class="detail-value">JPG (Color RGB)</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Hora:</span>
+                            <span class="detail-value">16:38:15</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Rostros:</span>
+                            <span class="detail-value">0 detectados</span>
+                        </div>
+                    </div>
+                    <a href="captures/2025-11-14/face_detection_20251114_163815.jpg" download class="download-btn">⬇️ Descargar</a>
+                </div>
+            </div>
+
+            <!-- Imagen en Escala de Grises -->
+            <div class="gallery-item">
+                <div class="image-container" onclick="openModal('captures/2025-11-14/face_detection_20251114_163815_gray.jpg')">
+                    <img src="captures/2025-11-14/face_detection_20251114_163815_gray.jpg" alt="Imagen Escala de Grises">
+                </div>
+                <div class="image-info">
+                    <h3>🖼️ Captura Procesada (Escala de Grises)</h3>
+                    <div class="image-details">
+                        <div class="detail-row">
+                            <span class="detail-label">Archivo:</span>
+                            <span class="detail-value">face_detection_20251114_163815_gray.jpg</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Tamaño:</span>
+                            <span class="detail-value">55.9 KB</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Formato:</span>
+                            <span class="detail-value">JPG (Escala de Grises)</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Hora:</span>
+                            <span class="detail-value">16:38:15</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Rostros:</span>
+                            <span class="detail-value">0 detectados</span>
+                        </div>
+                    </div>
+                    <a href="captures/2025-11-14/face_detection_20251114_163815_gray.jpg" download class="download-btn">⬇️ Descargar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🤖 Sistema Automático de Detección de Rostros</p>
+            <p>Próxima ejecución: cada 10 minutos</p>
+            <p style="margin-top: 20px; font-size: 0.9em;">📁 Carpeta: <code>captures/2025-11-14/</code></p>
+        </div>
+    </div>
+
+    <!-- Modal para ver imagen completa -->
+    <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        function openModal(imagePath) {
+            const modal = document.getElementById("imageModal");
+            const modalImage = document.getElementById("modalImage");
+            modalImage.src = imagePath;
+            modal.style.display = "block";
+        }
+
+        function closeModal() {
+            const modal = document.getElementById("imageModal");
+            modal.style.display = "none";
+        }
+
+        // Cerrar modal al hacer clic fuera de la imagen
+        window.onclick = function(event) {
+            const modal = document.getElementById("imageModal");
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+        // Permitir cerrar con tecla ESC
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
